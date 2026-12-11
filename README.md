@@ -47,8 +47,8 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name: RAJASREE.M
+### Register Number: 26019643
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
